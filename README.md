@@ -2,6 +2,8 @@
 
 Interactive real-time currency converter built with React, Vite, and Tailwind CSS.
 
+**Live Demo:** [https://bytesbybrave-currency-converter.vercel.app](https://bytesbybrave-currency-converter.vercel.app)
+
 ## Overview
 
 Clean, responsive currency converter web app for converting between world currencies.
